@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shreyas Pathak — Backend Software Engineer</title>
+  <meta name="description" content="Shreyas Pathak — Backend Software Engineer building scalable Python and AI systems alongside custom C# game engines and mods." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='black'/%3E%3Cg stroke='%23ef4b4b' stroke-width='12' stroke-linecap='round'%3E%3Cpath d='M50 12v76M17 31l66 38M17 69l66-38'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow" id="glow" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <nav class="nav__links" id="navLinks">
+      <a href="#top" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#journey">Journey</a>
+    </nav>
+
+    <a href="#top" class="logo" aria-label="Home">
+      <svg viewBox="0 0 100 100" width="46" height="46" fill="none" stroke="#ef4b4b" stroke-width="10" stroke-linecap="round">
+        <path d="M50 8v84M13.6 29l72.8 42M13.6 71l72.8-42"/>
+      </svg>
+    </a>
+
+    <div class="nav__right">
+      <div class="socials">
+        <a href="https://github.com/Shreongit" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+        <a href="https://www.linkedin.com/in/shreyaspathakk" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.05c.53-1 1.84-2.06 3.78-2.06 4.04 0 4.79 2.66 4.79 6.12V21h-4v-4.96c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg></a>
+        <a href="mailto:pathakshreyas04@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+      </div>
+      <a href="#connect" class="status"><i></i>Open to work</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <img class="hero__photo" src="assets/photo.jpg" alt="" onerror="this.remove()" />
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__text">
+        <p class="hero__hey reveal">Hey there,</p>
+        <h1 class="hero__name reveal"><span>I’m Shreyas</span><span>Pathak</span></h1>
+        <p class="hero__role reveal"><i class="dash"></i><span id="typed"></span><b class="caret"></b></p>
+        <p class="hero__desc reveal">Backend Software Engineer building scalable Python and AI systems alongside custom C# game engines and mods.</p>
+        <div class="hero__cta reveal">
+          <a href="#connect" class="btn btn--red">Get in touch</a>
+          <a href="#work" class="btn btn--ghost">See my work <span>↓</span></a>
+        </div>
+      </div>
+
+      <ul class="stats">
+        <li class="reveal"><strong><span class="count" data-to="1">0</span><em>+</em></strong><small>Years of experience</small></li>
+        <li class="reveal"><strong><span class="count" data-to="5">0</span><em>+</em></strong><small>Completed projects</small></li>
+        <li class="reveal"><strong><span class="count" data-to="10" data-suffix="K">0</span><em>+</em></strong><small>Satisfied users</small></li>
+      </ul>
+
+      <div class="scroll" aria-hidden="true"><span></span>Scroll</div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Python</span><span>C#</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>Scikit-learn</span><span>PyTorch</span><span>TypeScript</span><span>Redis</span><span>Celery</span><span>.NET 10</span>
+        <span>Python</span><span>C#</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>Scikit-learn</span><span>PyTorch</span><span>TypeScript</span><span>Redis</span><span>Celery</span><span>.NET 10</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="split about" id="about">
+      <div class="split__head reveal">
+        <p class="eyebrow">01 — About</p>
+        <h2>About me</h2>
+        <p class="lead">I’m a Computer Science undergraduate at PSIT Kanpur and a Backend AI Engineering Intern. I build Python and C# applications, RESTful APIs and full-stack web tools — and I care about software that is reliable, tested and honest about its trade-offs.</p>
+        <div class="about__companies">
+          <h3>Companies I worked for</h3>
+          <ul>
+            <li><b>FlyRank AI</b><span>Backend AI Engineering Intern</span></li>
+            <li><b>InAmigos Foundation</b><span>Data Analytics Intern · Best Performing Intern</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="term reveal" id="term">
+        <div class="term__bar"><i></i><i></i><i></i><span>shreyas@portfolio:~</span></div>
+        <pre class="term__body"><code><span class="c-mut">$</span> whoami
+<span class="c-red">shreyas_pathak</span>
+
+<span class="c-mut">$</span> cat profile.json
+{
+  <span class="c-key">"role"</span>:      <span class="c-str">"Backend Software Engineer"</span>,
+  <span class="c-key">"studying"</span>:  <span class="c-str">"B.Tech CS @ PSIT Kanpur"</span>,
+  <span class="c-key">"languages"</span>: [<span class="c-str">"Python"</span>, <span class="c-str">"C#"</span>, <span class="c-str">"TypeScript"</span>, <span class="c-str">"SQL"</span>],
+  <span class="c-key">"loves"</span>:     [<span class="c-str">"APIs"</span>, <span class="c-str">"AI/ML"</span>, <span class="c-str">"game engines"</span>],
+  <span class="c-key">"seeking"</span>:   <span class="c-str">"Software Engineer role"</span>,
+  <span class="c-key">"status"</span>:    <span class="c-str">"open_to_work"</span>
+}
+
+<span class="c-mut">$</span> <b class="caret"></b></code></pre>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="split skills" id="skills">
+      <div class="split__head reveal">
+        <p class="eyebrow">02 — Skills</p>
+        <h2>My Skills</h2>
+        <p class="lead">Python and C# at the core, with FastAPI backends, React frontends and a steady habit of testing and debugging what I build.</p>
+        <a href="#connect" class="btn btn--outline">Contact Me</a>
+      </div>
+      <ul class="rows">
+        <li class="row reveal">
+          <span class="row__n">01</span>
+          <div><h3><a class="row__link" href="https://github.com/Shreongit/API-TESTER" target="_blank" rel="noopener">Backend Engineering</a></h3><p>FastAPI · Flask · Node.js · REST APIs · PostgreSQL · SQLite · SQLAlchemy · Celery · Redis</p></div>
+          <span class="arrow">→</span>
+        </li>
+        <li class="row reveal">
+          <span class="row__n">02</span>
+          <div><h3><a class="row__link" href="https://github.com/Shreongit/Proba.Labs" target="_blank" rel="noopener">AI &amp; Machine Learning</a></h3><p>NumPy · Pandas · Scikit-learn · PyTorch · SHAP · Data Processing · AI Integration</p></div>
+          <span class="arrow">→</span>
+        </li>
+        <li class="row reveal">
+          <span class="row__n">03</span>
+          <div><h3><a class="row__link" href="https://github.com/Shreongit/RevShield" target="_blank" rel="noopener">Frontend Development</a></h3><p>React.js · TypeScript · Tailwind CSS · Vite · HTML5 · CSS3 · Responsive Design</p></div>
+          <span class="arrow">→</span>
+        </li>
+        <li class="row reveal">
+          <span class="row__n">04</span>
+          <div><h3><a class="row__link" href="https://github.com/Shreongit/Shreyas.Advanced.2.Dimensional.Game.Engine" target="_blank" rel="noopener">C# &amp; Game Engines</a></h3><p>C# · .NET 10 · ScriptHookV · ScriptHookVDotNet · CLI Development · Automation</p><a class="row__sub" href="https://github.com/Shreongit/Gameconfiguration" target="_blank" rel="noopener">Also: Gameconfiguration ↗</a></div>
+          <span class="arrow">→</span>
+        </li>
+        <li class="row reveal">
+          <span class="row__n">05</span>
+          <div><h3><a class="row__link" href="https://github.com/Shreongit/Finder" target="_blank" rel="noopener">Tools &amp; Core CS</a></h3><p>Git · Docker · Postman · Pytest · Linux · DSA · OOP · Concurrency · Architecture</p></div>
+          <span class="arrow">→</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- WORK -->
+    <section class="work" id="work">
+      <div class="work__head reveal">
+        <div>
+          <p class="eyebrow">03 — Work</p>
+          <h2>My latest work</h2>
+        </div>
+        <a href="https://github.com/Shreongit" target="_blank" rel="noopener" class="btn btn--red">Browse github</a>
+      </div>
+
+      <div class="cards">
+        <!-- RevShield -->
+        <article class="card reveal" data-tilt>
+          <div class="card__visual v-shield">
+            <svg viewBox="0 0 120 140" class="shield" aria-hidden="true"><path d="M60 8 14 26v38c0 33 20 58 46 68 26-10 46-35 46-68V26L60 8Z" fill="none" stroke="#ef4b4b" stroke-width="3"/><path d="m40 70 14 14 28-30" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <ul class="checks"><li>TLS</li><li>Headers</li><li>Trackers</li><li>Cookies</li><li>Redirects</li></ul>
+          </div>
+          <div class="card__body">
+            <span class="card__num">01</span>
+            <h3>RevShield</h3>
+            <p class="card__sub">Website Security &amp; Privacy Analysis Platform</p>
+            <p>Open-source FastAPI/React platform that audits any URL for TLS, security headers, trackers, cookies and redirects. Ships an interpretable Scikit-learn phishing classifier, an MV3 tracker-blocking extension, anti-SSRF protections and a Dockerized stack validated with Pytest.</p>
+            <div class="tags"><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>Scikit-learn</span></div>
+            <a href="https://github.com/Shreongit/RevShield" target="_blank" rel="noopener" class="link">See full project <span>↗</span></a>
+          </div>
+        </article>
+
+        <!-- Proba Labs -->
+        <article class="card reveal" data-tilt>
+          <div class="card__visual v-pipe">
+            <div class="pipe"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="mono">7-stage evaluation pipeline</p>
+            <ul class="mini"><li>Performance</li><li>Robustness</li><li>Fairness</li><li>Explainability</li><li>Drift</li></ul>
+          </div>
+          <div class="card__body">
+            <span class="card__num">02</span>
+            <h3>Proba Labs</h3>
+            <p class="card__sub">AI Model Evaluation &amp; Quality Engineering</p>
+            <p>An ML evaluation platform covering performance, robustness, fairness, explainability and drift in a 7-stage pipeline. FastAPI/PostgreSQL backend with Celery async jobs, SHAP explainability and MinIO/S3 storage.</p>
+            <div class="tags"><span>FastAPI</span><span>Celery</span><span>PyTorch</span><span>SHAP</span><span>Docker</span></div>
+            <a href="https://github.com/Shreongit/Proba.Labs" target="_blank" rel="noopener" class="link">See full project <span>↗</span></a>
+          </div>
+        </article>
+
+        <!-- Finder -->
+        <article class="card reveal" data-tilt>
+          <div class="card__visual v-finder">
+            <span class="badge">✱ Built out of curiosity</span>
+            <div class="fbar"><span>⌕</span><b>Search apps, files, settings, web…</b><kbd>global shortcut</kbd></div>
+            <ul class="fres"><li>Apps</li><li>Files</li><li>Folders</li><li>Windows settings</li><li>Web search</li></ul>
+          </div>
+          <div class="card__body">
+            <span class="card__num">03</span>
+            <h3>Finder</h3>
+            <p class="card__sub">Lightweight Windows search launcher</p>
+            <p>Quickly find and open apps, files, folders, Windows settings and web searches with a global keyboard shortcut. Live on Product Hunt.</p>
+            <div class="tags"><span>Windows</span><span>Launcher</span><span>Productivity</span></div>
+            <div class="links"><a href="https://github.com/Shreongit/Finder" target="_blank" rel="noopener" class="link">See on GitHub <span>↗</span></a><a href="https://www.producthunt.com/products/finder-5" target="_blank" rel="noopener" class="link">Product Hunt <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <!-- SA2DGE -->
+        <article class="card reveal" data-tilt>
+          <div class="card__visual v-engine">
+            <span class="badge">✱ Built out of curiosity</span>
+            <div class="stage"><i class="sprite"></i></div>
+            <p class="mono">C# · .NET · Direct3D 11</p>
+          </div>
+          <div class="card__body">
+            <span class="card__num">04</span>
+            <h3>SA2DGE</h3>
+            <p class="card__sub">Shreyas’s Advanced 2 Dimensional Game Engine</p>
+            <p>A custom C#/.NET 2D game engine rendering on Vortice and Direct3D 11, built from scratch and paired with a game configuration toolkit.</p>
+            <div class="tags"><span>C#</span><span>.NET</span><span>Direct3D 11</span><span>Vortice</span></div>
+            <div class="links"><a href="https://github.com/Shreongit/Shreyas.Advanced.2.Dimensional.Game.Engine" target="_blank" rel="noopener" class="link">See full project <span>↗</span></a><a href="https://github.com/Shreongit/Gameconfiguration" target="_blank" rel="noopener" class="link">Gameconfiguration <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <!-- API tester -->
+        <article class="card reveal" data-tilt>
+          <div class="card__visual v-bars">
+            <div class="bars"><i style="--h:35%"></i><i style="--h:60%"></i><i style="--h:45%"></i><i style="--h:85%"></i><i style="--h:55%"></i><i style="--h:70%"></i><i style="--h:40%"></i><i style="--h:92%"></i><i style="--h:50%"></i></div>
+            <p class="mono">response time · throughput · error rate</p>
+          </div>
+          <div class="card__body">
+            <span class="card__num">05</span>
+            <h3>API Load Tester</h3>
+            <p class="card__sub">Bottleneck Detector</p>
+            <p>A thread-safe Python tool that simulates concurrent users against REST APIs with pre-built and custom scenarios, then pinpoints bottlenecks and reports as console, JSON and CSV output.</p>
+            <div class="tags"><span>Python</span><span>Concurrency</span><span>REST APIs</span></div>
+            <a href="https://github.com/Shreongit/API-TESTER" target="_blank" rel="noopener" class="link">See full project <span>↗</span></a>
+          </div>
+        </article>
+
+        <!-- GTA mods -->
+        <article class="card reveal" data-tilt>
+          <div class="card__visual v-code">
+            <div class="big">10K<em>+</em></div>
+            <p class="mono">downloads · 3 published mods</p>
+            <pre class="snip"><code><span class="c-key">public class</span> <span class="c-red">Mod</span> : Script
+{
+  <span class="c-key">void</span> OnTick() { <span class="c-mut">/* .NET 10 */</span> }
+}</code></pre>
+          </div>
+          <div class="card__body">
+            <span class="card__num">06</span>
+            <h3>GTA V Mods</h3>
+            <p class="card__sub">Gameplay modding in C#</p>
+            <p>Three published Grand Theft Auto V mods built with C#, ScriptHookV and ScriptHookVDotNet on .NET 10, refined through iterative testing and debugging of in-game scripts.</p>
+            <div class="tags"><span>C#</span><span>.NET 10</span><span>ScriptHookV</span></div>
+            <a href="https://www.gta5-mods.com/users/Shreonmods" target="_blank" rel="noopener" class="link">See full project <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="connect">
+      <div class="cta__marquee" aria-hidden="true"><div><span>Let’s build something</span><span>Let’s build something</span><span>Let’s build something</span><span>Let’s build something</span></div></div>
+      <div class="cta__inner reveal">
+        <h2>Have an idea?<br />Let’s get in touch</h2>
+        <p>Open to Software Engineer roles where I can build reliable, well-tested software. Drop me a line.</p>
+        <div class="cta__actions">
+          <a href="mailto:pathakshreyas04@gmail.com" class="btn btn--white">pathakshreyas04@gmail.com</a>
+          <button class="btn btn--dark" id="copy">Copy email</button>
+          <a href="https://www.linkedin.com/in/shreyaspathakk" target="_blank" rel="noopener" class="btn btn--dark">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="exp" id="journey">
+      <div class="exp__head reveal">
+        <div>
+          <p class="eyebrow">04 — Journey</p>
+          <h2>Take a look at my<br />past experience</h2>
+        </div>
+      </div>
+      <div class="exp__grid">
+        <article class="reveal">
+          <div class="exp__top"><div><h3>FlyRank AI</h3><span>Backend AI Engineering Intern</span></div><em>Sep 2026 — Nov 2026</em></div>
+          <p>Developed and maintained Python backend functionality using AI-powered tools across the workflow. Debugged issues, validated fixes through testing and shipped AI-driven improvements to existing features.</p>
+        </article>
+        <article class="reveal">
+          <div class="exp__top"><div><h3>InAmigos Foundation</h3><span>Data Analytics Intern</span></div><em>Aug 2026 — Oct 2026</em></div>
+          <p>Performed data analysis, processing and visualization with Python and Pandas on practical, AI-related projects. Awarded Best Performing Intern.</p>
+        </article>
+        <article class="reveal">
+          <div class="exp__top"><div><h3>PSIT Kanpur</h3><span>B.Tech, Computer Science</span></div><em>Aug 2024 — Present</em></div>
+          <p>Pranveer Singh Institute of Technology. DSA, OOP, database management, software architecture, concurrency, testing and debugging.</p>
+        </article>
+        <article class="reveal">
+          <div class="exp__top"><div><h3>Independent</h3><span>Gameplay Modder · GTA V</span></div><em>10K+ downloads</em></div>
+          <p>Developed and published 3 game mods using C#, ScriptHookV and ScriptHookVDotNet on .NET 10, strengthening C# and debugging skills through iterative development.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="ach">
+      <div class="ach__head reveal">
+        <div>
+          <p class="eyebrow">05 — Recognition</p>
+          <h2>Achievements &amp;<br />Certifications</h2>
+        </div>
+      </div>
+      <div class="ach__grid">
+        <article class="ach__big reveal">
+          <div class="meta"><span>Achievement</span><i></i><span>Oct 2026</span></div>
+          <h3>Best Performing Intern</h3>
+          <p>Certificate of Appreciation from InAmigos for outstanding work as a Data Analytics Intern.</p>
+          <div class="ach__rank"><strong>350</strong><span>/ 4,094<small>HackerRank Orchestrate rank</small></span></div>
+        </article>
+        <div class="ach__list">
+          <article class="reveal"><div class="meta"><span>Hackathon</span><i></i><span>Nov 2026</span></div><h3>Build With Bharat 5.0 — Finalist, Microsoft Gurugram</h3></article>
+          <article class="reveal"><div class="meta"><span>Hackathon</span><i></i><span>Sep 2026</span></div><h3>HackDevengers 2.0 — Certificate of Appreciation</h3></article>
+          <article class="reveal"><div class="meta"><span>Hackathon</span><i></i><span>Sep 2026</span></div><h3>Build With Bharat 2.0 — Participation, NIT Delhi</h3></article>
+          <article class="reveal"><div class="meta"><span>Certification</span><i></i><span>Oct 2026</span></div><h3>HackerRank Software Engineer Intern — Problem Solving &amp; SQL</h3></article>
+          <article class="reveal"><div class="meta"><span>Certification</span><i></i><span>Sep 2026</span></div><h3>Machine Learning Explainability — Kaggle</h3></article>
+          <article class="reveal"><div class="meta"><span>Certification</span><i></i><span>Aug 2026</span></div><h3>Foundational C# with Microsoft — freeCodeCamp</h3></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__big" aria-hidden="true">Shreyas Pathak</div>
+    <div class="footer__row">
+      <p>© <span id="year">2026</span> Shreyas Pathak</p>
+      <p class="mono">Python · C# · AI · Backend</p>
+      <nav>
+        <a href="https://github.com/Shreongit" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shreyaspathakk" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.gta5-mods.com/users/Shreonmods" target="_blank" rel="noopener">GTA5-Mods</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
